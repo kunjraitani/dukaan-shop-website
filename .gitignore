@@ -1,0 +1,7 @@
+# Never commit private accounting files or local environment files.
+dukaan-data.json
+*.db
+*.sqlite
+.env
+.DS_Store
+Thumbs.db
